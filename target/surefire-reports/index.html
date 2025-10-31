@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-CryptoNews_Suite" class="navigator-link">
+              <span class="suite-name border-failed">CryptoNews Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-CryptoNews_Suite" class="navigator-link ">
+                    <span>C:\Users\asus\eclipse\WorkSpace\cryptonewsproject\smoke.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-CryptoNews_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-CryptoNews_Suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-CryptoNews_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-CryptoNews_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-CryptoNews_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-CryptoNews_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">3 methods, 1 failed,   2 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-CryptoNews_Suite" class="hide-methods failed suite-CryptoNews_Suite"> (hide)</a> <!-- hide-methods failed suite-CryptoNews_Suite -->
+                      <a href="#" panel-name="suite-CryptoNews_Suite" class="show-methods failed suite-CryptoNews_Suite"> (show)</a> <!-- show-methods failed suite-CryptoNews_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-CryptoNews_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CryptoNews_Suite" title="Tests.TC03_verify_header_links" class="method navigator-link" hash-for-method="verifyHeaderLinksAreValid">verifyHeaderLinksAreValid</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-CryptoNews_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-CryptoNews_Suite" class="hide-methods passed suite-CryptoNews_Suite"> (hide)</a> <!-- hide-methods passed suite-CryptoNews_Suite -->
+                      <a href="#" panel-name="suite-CryptoNews_Suite" class="show-methods passed suite-CryptoNews_Suite"> (show)</a> <!-- show-methods passed suite-CryptoNews_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-CryptoNews_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CryptoNews_Suite" title="Tests.TC01_verify_main_article_Title" class="method navigator-link" hash-for-method="verify_main_article_Title">verify_main_article_Title</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CryptoNews_Suite" title="Tests.TC02_verify_main_article_content" class="method navigator-link" hash-for-method="verify_main_article_content_is_displayed">verify_main_article_content_is_displayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-CryptoNews_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-CryptoNews_Suite" class="panel CryptoNews_Suite">
+          <div class="suite-CryptoNews_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">Tests.TC03_verify_header_links</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHeaderLinksAreValid">
+                  </a> <!-- verifyHeaderLinksAreValid -->
+                  <span class="method-name">verifyHeaderLinksAreValid</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/virginia-senate-committee-proposes-annual-funding-for-crypto-commission/# expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/de/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/fr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ru/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/tr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/jp/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/nl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/it/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ar/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cn/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/es/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/br/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/se/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/no/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/fi/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/kr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/id/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/vn/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/th/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/sl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cz/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/pl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/hu/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/bitcoin-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/altcoin-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ethereum-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/blockchain-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/defi-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/nft-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/features/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/opinions/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/press-releases/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/sponsored/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/academy/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-presales/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/top-crypto-for-diversification/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-to-buy/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/new-cryptocurrency/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/meme-coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-solana-meme-coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/next-crypto-to-explode/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-anonymous-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-betting-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-gambling-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/crypto-futures-trading-platforms/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/anonymous-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-decentralized-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-non-custodial-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-wallet-for-gambling/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/how-to-choose-a-crypto-wallet/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/crypto-wallets-with-exchanges/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-exchanges/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/price-tracker/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ethereum-gas-tracker/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/crypto-tax-calculator/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/price-predictions/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/converter/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/academy/what-is-the-fear-and-greed-index-in-crypto-and-how-to-use-it/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/about-us/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/about-us/editorial-guidelines/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/editors/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/advertising/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/contact-us/ expected [true] but found [false],
+	Link is broken: https://x.com/cryptonews/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/bitcoin-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/altcoin-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ethereum-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/defi-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/blockchain-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/nft-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/features/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/opinions/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/press-releases/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/sponsored/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/#/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/price-predictions/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/price-analysis/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reports/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/#/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/top-crypto-for-diversification/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-presales/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/new-cryptocurrency/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/next-crypto-to-explode/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/meme-coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-solana-meme-coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-to-buy/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/best-wallet-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/anonymous-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-decentralized-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/how-to-choose-a-crypto-wallet/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/is-cryptocurrency-safe/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-exchanges/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/coinfutures-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/margex-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/mexc-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/blofin-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/binance-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-gambling-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/crypto-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-anonymous-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-betting-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-instant-withdrawal-bitcoin-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-poker-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-metamask-casino-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-ethereum-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-solana-casino-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/crypto-futures-trading-platforms/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/best-wallet-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/ledger-stax-wallet/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/zengo-wallet-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/cypherock-x1-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/tangem-wallet-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/academy/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/crypto-tools/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ethereum-gas-tracker/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/crypto-tax-calculator/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/crypto-profit-calculator/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/price-tracker/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/converter/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/academy/what-is-the-fear-and-greed-index-in-crypto-and-how-to-use-it/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/podcast/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/about-us/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/about-us/editorial-guidelines/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/editors/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/advertising/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/contact-us/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/de/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/fr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ru/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/tr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/jp/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/nl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/it/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ar/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cn/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/es/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/br/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/se/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/no/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/fi/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/kr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/id/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/vn/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/th/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/sl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cz/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/pl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/hu/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ext/bestwallet/?transfer=1 expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ext/bestwallet/?transfer=1 expected [true] but found [false]
+	at Tests.TC03_verify_header_links.verifyHeaderLinksAreValid(TC03_verify_header_links.java:34)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+... Removed 19 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-CryptoNews_Suite-class-failed -->
+          <div class="suite-CryptoNews_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Tests.TC01_verify_main_article_Title</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verify_main_article_Title">
+                  </a> <!-- verify_main_article_Title -->
+                  <span class="method-name">verify_main_article_Title</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-CryptoNews_Suite-class-passed -->
+          <div class="suite-CryptoNews_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Tests.TC02_verify_main_article_content</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verify_main_article_content_is_displayed">
+                  </a> <!-- verify_main_article_content_is_displayed -->
+                  <span class="method-name">verify_main_article_content_is_displayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-CryptoNews_Suite-class-passed -->
+        </div> <!-- panel CryptoNews_Suite -->
+        <div panel-name="test-xml-CryptoNews_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\asus\eclipse\WorkSpace\cryptonewsproject\smoke.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite parallel=&quot;tests&quot; name=&quot;CryptoNews Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;groups&gt;
+    &lt;run&gt;
+      &lt;include name=&quot;smoke&quot;/&gt;
+    &lt;/run&gt;
+  &lt;/groups&gt;
+  &lt;groups&gt;
+    &lt;run&gt;
+      &lt;include name=&quot;smoke&quot;/&gt;
+    &lt;/run&gt;
+  &lt;/groups&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;TestComponents.Listeners&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; parallel=&quot;tests&quot; name=&quot;Article Validation&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;Tests.TC01_verify_main_article_Title&quot;/&gt;
+      &lt;class name=&quot;Tests.TC02_verify_main_article_content&quot;/&gt;
+      &lt;class name=&quot;Tests.TC03_verify_header_links&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Article Validation --&gt;
+&lt;/suite&gt; &lt;!-- CryptoNews Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-CryptoNews_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for CryptoNews Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Article Validation (3 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-CryptoNews_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for CryptoNews Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyHeaderLinksAreValid</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verify_main_article_Title</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verify_main_article_content_is_displayed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-CryptoNews_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for CryptoNews Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_CryptoNews_Suite');
+function tableData_CryptoNews_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(3);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifyHeaderLinksAreValid')
+data.setCell(0, 2, 'Tests.TC03_verify_header_links')
+data.setCell(0, 3, 20399);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verify_main_article_content_is_displayed')
+data.setCell(1, 2, 'Tests.TC02_verify_main_article_content')
+data.setCell(1, 3, 547);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verify_main_article_Title')
+data.setCell(2, 2, 'Tests.TC01_verify_main_article_Title')
+data.setCell(2, 3, 96);
+window.suiteTableData['CryptoNews_Suite']= { tableData: data, tableDiv: 'times-div-CryptoNews_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 42 seconds</span>
+              <div id="times-div-CryptoNews_Suite">
+              </div> <!-- times-div-CryptoNews_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-CryptoNews_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for CryptoNews Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-CryptoNews_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-CryptoNews_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">Tests.TC01_verify_main_article_Title</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">LaunchApplication</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verify_main_article_Title</span>
+                <span class="method-start">8863 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">8961 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Tests.TC02_verify_main_article_content</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">LaunchApplication</span>
+                <span class="method-start">9641 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verify_main_article_content_is_displayed</span>
+                <span class="method-start">14300 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">14849 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Tests.TC03_verify_header_links</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">LaunchApplication</span>
+                <span class="method-start">15592 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyHeaderLinksAreValid</span>
+                <span class="method-start">21416 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">42155 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

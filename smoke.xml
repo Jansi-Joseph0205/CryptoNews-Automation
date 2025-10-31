@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="CryptoNews Suite" parallel="tests">
+
+    <!-- ✅ Groups come first -->
+    <groups>
+        <run>
+            <include name="smoke"/>
+        </run>
+    </groups>
+
+    <!-- ✅ Listeners after groups -->
+    <listeners>
+        <listener class-name="TestComponents.Listeners"/>
+    </listeners>
+
+    <!-- ✅ Then the test classes -->
+    <test thread-count="5" name="Article Validation">
+        <classes>
+            <class name="Tests.TC01_verify_main_article_Title"/>
+             <class name="Tests.TC02_verify_main_article_content"/>
+             <class name="Tests.TC03_verify_header_links"/>
+        </classes>
+    </test>
+
+</suite>

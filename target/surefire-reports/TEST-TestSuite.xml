@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="44.941" tests="3" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\asus\eclipse\WorkSpace\cryptonewsproject\target\test-classes;C:\Users\asus\eclipse\WorkSpace\cryptonewsproject\target\classes;C:\Users\asus\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\asus\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\asus\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\asus\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-java\4.25.0\selenium-java-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-api\4.25.0\selenium-api-4.25.0.jar;C:\Users\asus\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.25.0\selenium-chrome-driver-4.25.0.jar;C:\Users\asus\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.25.0\selenium-chromium-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-json\4.25.0\selenium-json-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.25.0\selenium-manager-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.25.0\selenium-devtools-v127-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v128\4.25.0\selenium-devtools-v128-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.25.0\selenium-devtools-v129-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.25.0\selenium-devtools-v85-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.25.0\selenium-edge-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.25.0\selenium-firefox-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-http\4.25.0\selenium-http-4.25.0.jar;C:\Users\asus\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.25.0\selenium-ie-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.25.0\selenium-remote-driver-4.25.0.jar;C:\Users\asus\.m2\repository\com\google\guava\guava\33.3.0-jre\guava-33.3.0-jre.jar;C:\Users\asus\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\asus\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\asus\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\asus\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\asus\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\asus\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-api\1.42.1\opentelemetry-api-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-context\1.42.1\opentelemetry-context-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.42.1\opentelemetry-exporter-logging-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.42.1\opentelemetry-sdk-common-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.42.1\opentelemetry-sdk-extension-autoconfigure-spi-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.42.1\opentelemetry-sdk-extension-autoconfigure-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.42.1-alpha\opentelemetry-api-incubator-1.42.1-alpha.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.42.1\opentelemetry-sdk-trace-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.42.1\opentelemetry-sdk-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.42.1\opentelemetry-sdk-metrics-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.42.1\opentelemetry-sdk-logs-1.42.1.jar;C:\Users\asus\.m2\repository\net\bytebuddy\byte-buddy\1.15.1\byte-buddy-1.15.1.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-os\4.25.0\selenium-os-4.25.0.jar;C:\Users\asus\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.25.0\selenium-safari-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-support\4.25.0\selenium-support-4.25.0.jar;C:\Users\asus\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.2\webdrivermanager-6.3.2.jar;C:\Users\asus\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\asus\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\asus\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\asus\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\asus\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\asus\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\asus\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\asus\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\asus\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\asus\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\asus\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\asus\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\asus\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\asus\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\asus\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\asus\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\asus\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\asus\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\asus\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\asus\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Europe/London"/>
+    <property name="suiteXmlFile" value="smoke.xml"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\asus\AppData\Local\Temp\surefire6399610404285535857\surefirebooter-20251031012312164_3.jar C:\Users\asus\AppData\Local\Temp\surefire6399610404285535857 2025-10-31T01-23-11_800-jvmRun1 surefire-20251031012312164_1tmp surefire_0-20251031012312164_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\asus\eclipse\WorkSpace\cryptonewsproject\target\test-classes;C:\Users\asus\eclipse\WorkSpace\cryptonewsproject\target\classes;C:\Users\asus\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\asus\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\asus\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\asus\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-java\4.25.0\selenium-java-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-api\4.25.0\selenium-api-4.25.0.jar;C:\Users\asus\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.25.0\selenium-chrome-driver-4.25.0.jar;C:\Users\asus\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.25.0\selenium-chromium-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-json\4.25.0\selenium-json-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.25.0\selenium-manager-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.25.0\selenium-devtools-v127-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v128\4.25.0\selenium-devtools-v128-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.25.0\selenium-devtools-v129-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.25.0\selenium-devtools-v85-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.25.0\selenium-edge-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.25.0\selenium-firefox-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-http\4.25.0\selenium-http-4.25.0.jar;C:\Users\asus\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.25.0\selenium-ie-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.25.0\selenium-remote-driver-4.25.0.jar;C:\Users\asus\.m2\repository\com\google\guava\guava\33.3.0-jre\guava-33.3.0-jre.jar;C:\Users\asus\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\asus\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\asus\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\asus\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\asus\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\asus\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-api\1.42.1\opentelemetry-api-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-context\1.42.1\opentelemetry-context-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.42.1\opentelemetry-exporter-logging-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.42.1\opentelemetry-sdk-common-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.42.1\opentelemetry-sdk-extension-autoconfigure-spi-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.42.1\opentelemetry-sdk-extension-autoconfigure-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.42.1-alpha\opentelemetry-api-incubator-1.42.1-alpha.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.42.1\opentelemetry-sdk-trace-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.42.1\opentelemetry-sdk-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.42.1\opentelemetry-sdk-metrics-1.42.1.jar;C:\Users\asus\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.42.1\opentelemetry-sdk-logs-1.42.1.jar;C:\Users\asus\.m2\repository\net\bytebuddy\byte-buddy\1.15.1\byte-buddy-1.15.1.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-os\4.25.0\selenium-os-4.25.0.jar;C:\Users\asus\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.25.0\selenium-safari-driver-4.25.0.jar;C:\Users\asus\.m2\repository\org\seleniumhq\selenium\selenium-support\4.25.0\selenium-support-4.25.0.jar;C:\Users\asus\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.2\webdrivermanager-6.3.2.jar;C:\Users\asus\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\asus\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\asus\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\asus\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\asus\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\asus\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\asus\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\asus\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\asus\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\asus\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\asus\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\asus\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\asus\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\asus\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\asus\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\asus\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\asus\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\asus\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\asus\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\asus\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\asus\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\asus"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\asus\eclipse\WorkSpace\cryptonewsproject"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\asus\AppData\Local\Temp\surefire6399610404285535857\surefirebooter-20251031012312164_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
+    <property name="user.name" value="asus"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\asus\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\asus\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.12"/>
+    <property name="user.dir" value="C:\Users\asus\eclipse\WorkSpace\cryptonewsproject"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-17\bin;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Users\asus\AppData\Local\Microsoft\WindowsApps;C:\Users\asus\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\asus\Maven\apache-maven-3.9.9\bin;C:\Users\asus\AppData\Roaming\npm;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.12+8-LTS-286"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="verify_main_article_Title" classname="Tests.TC01_verify_main_article_Title" time="0.098">
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Oct 31, 2025 1:23:16 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 141
+Oct 31, 2025 1:23:16 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 141.0.7390.123. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verify_main_article_content_is_displayed" classname="Tests.TC02_verify_main_article_content" time="0.547">
+    <system-out><![CDATA[Starting test: Verify Main Article Content
+Test passed: Article content is displayed successfully
+]]></system-out>
+    <system-err><![CDATA[Oct 31, 2025 1:23:25 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 141
+Oct 31, 2025 1:23:25 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 141.0.7390.123. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyHeaderLinksAreValid" classname="Tests.TC03_verify_header_links" time="20.739">
+    <failure message="The following asserts failed:&#10;	Link is broken: https://cryptonews.com/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/virginia-senate-committee-proposes-annual-funding-for-crypto-commission/# expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/de/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/fr/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ru/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/tr/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/jp/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/nl/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/it/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ar/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cn/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/es/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/br/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/se/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/no/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/fi/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/kr/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/id/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/vn/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/th/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/sl/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cz/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/pl/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/hu/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/bitcoin-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/altcoin-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/ethereum-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/blockchain-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/defi-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/nft-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/exclusives/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/exclusives/features/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/exclusives/opinions/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/press-releases/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/sponsored/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/academy/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-presales/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/top-crypto-for-diversification/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-to-buy/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/new-cryptocurrency/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/meme-coins/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-solana-meme-coins/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/next-crypto-to-explode/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-casinos/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-anonymous-casinos/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-betting-sites/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-gambling-sites/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/crypto-futures-trading-platforms/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-wallets/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/anonymous-crypto-wallets/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-decentralized-crypto-wallets/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-non-custodial-wallets/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-wallet-for-gambling/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/how-to-choose-a-crypto-wallet/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/crypto-wallets-with-exchanges/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-exchanges/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/price-tracker/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ethereum-gas-tracker/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/crypto-tax-calculator/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/price-predictions/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/coins/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/converter/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/academy/what-is-the-fear-and-greed-index-in-crypto-and-how-to-use-it/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/about-us/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/about-us/editorial-guidelines/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/editors/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/advertising/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/contact-us/ expected [true] but found [false],&#10;	Link is broken: https://x.com/cryptonews/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/bitcoin-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/altcoin-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/ethereum-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/defi-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/blockchain-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/nft-news/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/exclusives/features/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/exclusives/opinions/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/exclusives/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/press-releases/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/sponsored/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/#/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/coins/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/price-predictions/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/news/price-analysis/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reports/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/#/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/top-crypto-for-diversification/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-presales/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/new-cryptocurrency/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/next-crypto-to-explode/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/meme-coins/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-solana-meme-coins/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-to-buy/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-wallets/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/best-wallet-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/anonymous-crypto-wallets/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-decentralized-crypto-wallets/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/how-to-choose-a-crypto-wallet/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/is-cryptocurrency-safe/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-exchanges/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/coinfutures-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/margex-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/mexc-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/blofin-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/binance-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-gambling-sites/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/crypto-casinos/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-anonymous-casinos/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-betting-sites/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-instant-withdrawal-bitcoin-casinos/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-poker-sites/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-metamask-casino-sites/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-ethereum-casinos/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/best-solana-casino-sites/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cryptocurrency/crypto-futures-trading-platforms/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/best-wallet-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/ledger-stax-wallet/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/zengo-wallet-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/cypherock-x1-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/reviews/tangem-wallet-review/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/academy/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/crypto-tools/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ethereum-gas-tracker/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/crypto-tax-calculator/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/crypto-profit-calculator/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/price-tracker/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/converter/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/academy/what-is-the-fear-and-greed-index-in-crypto-and-how-to-use-it/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/exclusives/podcast/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/about-us/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/about-us/editorial-guidelines/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/editors/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/advertising/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/contact-us/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/de/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/fr/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ru/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/tr/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/jp/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/nl/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/it/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ar/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cn/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/es/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/br/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/se/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/no/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/fi/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/kr/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/id/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/vn/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/th/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/sl/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/cz/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/pl/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/hu/ expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ext/bestwallet/?transfer=1 expected [true] but found [false],&#10;	Link is broken: https://cryptonews.com/ext/bestwallet/?transfer=1 expected [true] but found [false]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+The following asserts failed:
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/virginia-senate-committee-proposes-annual-funding-for-crypto-commission/# expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/de/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/fr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ru/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/tr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/jp/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/nl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/it/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ar/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cn/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/es/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/br/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/se/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/no/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/fi/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/kr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/id/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/vn/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/th/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/sl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cz/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/pl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/hu/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/bitcoin-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/altcoin-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ethereum-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/blockchain-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/defi-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/nft-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/features/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/opinions/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/press-releases/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/sponsored/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/academy/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-presales/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/top-crypto-for-diversification/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-to-buy/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/new-cryptocurrency/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/meme-coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-solana-meme-coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/next-crypto-to-explode/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-anonymous-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-betting-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-gambling-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/crypto-futures-trading-platforms/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/anonymous-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-decentralized-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-non-custodial-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-wallet-for-gambling/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/how-to-choose-a-crypto-wallet/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/crypto-wallets-with-exchanges/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-exchanges/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/price-tracker/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ethereum-gas-tracker/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/crypto-tax-calculator/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/price-predictions/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/converter/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/academy/what-is-the-fear-and-greed-index-in-crypto-and-how-to-use-it/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/about-us/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/about-us/editorial-guidelines/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/editors/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/advertising/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/contact-us/ expected [true] but found [false],
+	Link is broken: https://x.com/cryptonews/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/bitcoin-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/altcoin-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/ethereum-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/defi-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/blockchain-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/nft-news/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/features/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/opinions/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/press-releases/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/sponsored/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/#/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/price-predictions/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/news/price-analysis/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reports/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/#/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/top-crypto-for-diversification/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-presales/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/new-cryptocurrency/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/next-crypto-to-explode/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/meme-coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-solana-meme-coins/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-to-buy/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/best-wallet-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/anonymous-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-decentralized-crypto-wallets/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/how-to-choose-a-crypto-wallet/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/is-cryptocurrency-safe/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-crypto-exchanges/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/coinfutures-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/margex-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/mexc-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/blofin-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/binance-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-gambling-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/crypto-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-anonymous-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-betting-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-instant-withdrawal-bitcoin-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-bitcoin-poker-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-metamask-casino-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-ethereum-casinos/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/best-solana-casino-sites/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cryptocurrency/crypto-futures-trading-platforms/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/best-wallet-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/ledger-stax-wallet/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/zengo-wallet-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/cypherock-x1-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/reviews/tangem-wallet-review/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/academy/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/crypto-tools/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ethereum-gas-tracker/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/crypto-tax-calculator/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/crypto-profit-calculator/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/price-tracker/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/converter/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/academy/what-is-the-fear-and-greed-index-in-crypto-and-how-to-use-it/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/exclusives/podcast/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/about-us/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/about-us/editorial-guidelines/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/editors/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/advertising/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/contact-us/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/de/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/fr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ru/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/tr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/jp/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/nl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/it/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ar/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cn/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/es/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/br/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/se/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/no/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/fi/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/kr/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/id/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/vn/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/th/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/sl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/cz/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/pl/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/hu/ expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ext/bestwallet/?transfer=1 expected [true] but found [false],
+	Link is broken: https://cryptonews.com/ext/bestwallet/?transfer=1 expected [true] but found [false]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at Tests.TC03_verify_header_links.verifyHeaderLinksAreValid(TC03_verify_header_links.java:34)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+]]></failure>
+    <system-out><![CDATA[https://cryptonews.com/ -> Broken
+https://cryptonews.com/news/virginia-senate-committee-proposes-annual-funding-for-crypto-commission/# -> Broken
+https://cryptonews.com/ -> Broken
+https://cryptonews.com/de/ -> Broken
+https://cryptonews.com/fr/ -> Broken
+https://cryptonews.com/ru/ -> Broken
+https://cryptonews.com/tr/ -> Broken
+https://cryptonews.com/jp/ -> Broken
+https://cryptonews.com/nl/ -> Broken
+https://cryptonews.com/it/ -> Broken
+https://cryptonews.com/ar/ -> Broken
+https://cryptonews.com/cn/ -> Broken
+https://cryptonews.com/es/ -> Broken
+https://cryptonews.com/br/ -> Broken
+https://cryptonews.com/se/ -> Broken
+https://cryptonews.com/no/ -> Broken
+https://cryptonews.com/fi/ -> Broken
+https://cryptonews.com/kr/ -> Broken
+https://cryptonews.com/id/ -> Broken
+https://cryptonews.com/vn/ -> Broken
+https://cryptonews.com/th/ -> Broken
+https://cryptonews.com/sl/ -> Broken
+https://cryptonews.com/cz/ -> Broken
+https://cryptonews.com/pl/ -> Broken
+https://cryptonews.com/hu/ -> Broken
+https://cryptonews.com/ -> Broken
+https://cryptonews.com/news/ -> Broken
+https://cryptonews.com/news/bitcoin-news/ -> Broken
+https://cryptonews.com/news/altcoin-news/ -> Broken
+https://cryptonews.com/news/ethereum-news/ -> Broken
+https://cryptonews.com/news/blockchain-news/ -> Broken
+https://cryptonews.com/news/defi-news/ -> Broken
+https://cryptonews.com/news/nft-news/ -> Broken
+https://cryptonews.com/exclusives/ -> Broken
+https://cryptonews.com/exclusives/features/ -> Broken
+https://cryptonews.com/exclusives/opinions/ -> Broken
+https://cryptonews.com/press-releases/ -> Broken
+https://cryptonews.com/news/sponsored/ -> Broken
+https://cryptonews.com/cryptocurrency/ -> Broken
+https://cryptonews.com/academy/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-presales/ -> Broken
+https://cryptonews.com/cryptocurrency/top-crypto-for-diversification/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-to-buy/ -> Broken
+https://cryptonews.com/cryptocurrency/new-cryptocurrency/ -> Broken
+https://cryptonews.com/cryptocurrency/meme-coins/ -> Broken
+https://cryptonews.com/cryptocurrency/best-solana-meme-coins/ -> Broken
+https://cryptonews.com/cryptocurrency/next-crypto-to-explode/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-casinos/ -> Broken
+https://cryptonews.com/cryptocurrency/best-anonymous-casinos/ -> Broken
+https://cryptonews.com/cryptocurrency/best-bitcoin-betting-sites/ -> Broken
+https://cryptonews.com/cryptocurrency/best-bitcoin-gambling-sites/ -> Broken
+https://cryptonews.com/cryptocurrency/crypto-futures-trading-platforms/ -> Broken
+https://cryptonews.com/reviews/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-wallets/ -> Broken
+https://cryptonews.com/cryptocurrency/anonymous-crypto-wallets/ -> Broken
+https://cryptonews.com/cryptocurrency/best-decentralized-crypto-wallets/ -> Broken
+https://cryptonews.com/cryptocurrency/best-non-custodial-wallets/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-wallet-for-gambling/ -> Broken
+https://cryptonews.com/cryptocurrency/how-to-choose-a-crypto-wallet/ -> Broken
+https://cryptonews.com/cryptocurrency/crypto-wallets-with-exchanges/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-exchanges/ -> Broken
+https://cryptonews.com/ -> Broken
+https://cryptonews.com/price-tracker/ -> Broken
+https://cryptonews.com/ethereum-gas-tracker/ -> Broken
+https://cryptonews.com/crypto-tax-calculator/ -> Broken
+https://cryptonews.com/price-predictions/ -> Broken
+https://cryptonews.com/coins/ -> Broken
+https://cryptonews.com/converter/ -> Broken
+https://cryptonews.com/academy/what-is-the-fear-and-greed-index-in-crypto-and-how-to-use-it/ -> Broken
+https://cryptonews.com/about-us/ -> Broken
+https://cryptonews.com/about-us/editorial-guidelines/ -> Broken
+https://cryptonews.com/editors/ -> Broken
+https://cryptonews.com/advertising/ -> Broken
+https://cryptonews.com/contact-us/ -> Broken
+https://x.com/cryptonews/ -> Broken
+https://www.youtube.com/channel/UCq1LxxUw6DVELFN0wOmLLQw -> OK
+https://www.linkedin.com/company/cryptonewscom/ -> OK
+https://t.me/cryptonews_official -> OK
+https://www.tiktok.com/@cryptonewstok -> OK
+https://podcasts.apple.com/podcast/cryptonews-podcast/id1559291408 -> OK
+https://open.spotify.com/show/6FXQYmW6kFqGcOWfLz7Mox -> OK
+https://cryptonews.com/news/ -> Broken
+https://cryptonews.com/news/ -> Broken
+https://cryptonews.com/news/bitcoin-news/ -> Broken
+https://cryptonews.com/news/altcoin-news/ -> Broken
+https://cryptonews.com/news/ethereum-news/ -> Broken
+https://cryptonews.com/news/defi-news/ -> Broken
+https://cryptonews.com/news/blockchain-news/ -> Broken
+https://cryptonews.com/news/nft-news/ -> Broken
+https://cryptonews.com/exclusives/features/ -> Broken
+https://cryptonews.com/exclusives/opinions/ -> Broken
+https://cryptonews.com/exclusives/ -> Broken
+https://cryptonews.com/press-releases/ -> Broken
+https://cryptonews.com/news/sponsored/ -> Broken
+https://cryptonews.com/#/ -> Broken
+https://cryptonews.com/coins/ -> Broken
+https://cryptonews.com/price-predictions/ -> Broken
+https://cryptonews.com/news/price-analysis/ -> Broken
+https://cryptonews.com/reports/ -> Broken
+https://cryptonews.com/cryptocurrency/ -> Broken
+https://cryptonews.com/#/ -> Broken
+https://cryptonews.com/cryptocurrency/top-crypto-for-diversification/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-presales/ -> Broken
+https://cryptonews.com/cryptocurrency/new-cryptocurrency/ -> Broken
+https://cryptonews.com/cryptocurrency/next-crypto-to-explode/ -> Broken
+https://cryptonews.com/cryptocurrency/meme-coins/ -> Broken
+https://cryptonews.com/cryptocurrency/best-solana-meme-coins/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-to-buy/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-wallets/ -> Broken
+https://cryptonews.com/reviews/best-wallet-review/ -> Broken
+https://cryptonews.com/cryptocurrency/anonymous-crypto-wallets/ -> Broken
+https://cryptonews.com/cryptocurrency/best-decentralized-crypto-wallets/ -> Broken
+https://cryptonews.com/cryptocurrency/how-to-choose-a-crypto-wallet/ -> Broken
+https://cryptonews.com/cryptocurrency/is-cryptocurrency-safe/ -> Broken
+https://cryptonews.com/cryptocurrency/best-crypto-exchanges/ -> Broken
+https://cryptonews.com/reviews/coinfutures-review/ -> Broken
+https://cryptonews.com/reviews/margex-review/ -> Broken
+https://cryptonews.com/reviews/mexc-review/ -> Broken
+https://cryptonews.com/reviews/blofin-review/ -> Broken
+https://cryptonews.com/reviews/binance-review/ -> Broken
+https://cryptonews.com/cryptocurrency/best-bitcoin-gambling-sites/ -> Broken
+https://cryptonews.com/cryptocurrency/crypto-casinos/ -> Broken
+https://cryptonews.com/cryptocurrency/best-anonymous-casinos/ -> Broken
+https://cryptonews.com/cryptocurrency/best-bitcoin-betting-sites/ -> Broken
+https://cryptonews.com/cryptocurrency/best-instant-withdrawal-bitcoin-casinos/ -> Broken
+https://cryptonews.com/cryptocurrency/best-bitcoin-poker-sites/ -> Broken
+https://cryptonews.com/cryptocurrency/best-metamask-casino-sites/ -> Broken
+https://cryptonews.com/cryptocurrency/best-ethereum-casinos/ -> Broken
+https://cryptonews.com/cryptocurrency/best-solana-casino-sites/ -> Broken
+https://cryptonews.com/cryptocurrency/crypto-futures-trading-platforms/ -> Broken
+https://cryptonews.com/reviews/ -> Broken
+https://cryptonews.com/reviews/best-wallet-review/ -> Broken
+https://cryptonews.com/reviews/ledger-stax-wallet/ -> Broken
+https://cryptonews.com/reviews/zengo-wallet-review/ -> Broken
+https://cryptonews.com/reviews/cypherock-x1-review/ -> Broken
+https://cryptonews.com/reviews/tangem-wallet-review/ -> Broken
+https://cryptonews.com/academy/ -> Broken
+https://cryptonews.com/crypto-tools/ -> Broken
+https://cryptonews.com/ethereum-gas-tracker/ -> Broken
+https://cryptonews.com/crypto-tax-calculator/ -> Broken
+https://cryptonews.com/crypto-profit-calculator/ -> Broken
+https://cryptonews.com/price-tracker/ -> Broken
+https://cryptonews.com/converter/ -> Broken
+https://cryptonews.com/academy/what-is-the-fear-and-greed-index-in-crypto-and-how-to-use-it/ -> Broken
+https://cryptonews.com/exclusives/podcast/ -> Broken
+https://cryptonews.com/about-us/ -> Broken
+https://cryptonews.com/about-us/editorial-guidelines/ -> Broken
+https://cryptonews.com/editors/ -> Broken
+https://cryptonews.com/advertising/ -> Broken
+https://cryptonews.com/contact-us/ -> Broken
+https://cryptonews.com/ -> Broken
+https://cryptonews.com/de/ -> Broken
+https://cryptonews.com/fr/ -> Broken
+https://cryptonews.com/ru/ -> Broken
+https://cryptonews.com/tr/ -> Broken
+https://cryptonews.com/jp/ -> Broken
+https://cryptonews.com/nl/ -> Broken
+https://cryptonews.com/it/ -> Broken
+https://cryptonews.com/ar/ -> Broken
+https://cryptonews.com/cn/ -> Broken
+https://cryptonews.com/es/ -> Broken
+https://cryptonews.com/br/ -> Broken
+https://cryptonews.com/se/ -> Broken
+https://cryptonews.com/no/ -> Broken
+https://cryptonews.com/fi/ -> Broken
+https://cryptonews.com/kr/ -> Broken
+https://cryptonews.com/id/ -> Broken
+https://cryptonews.com/vn/ -> Broken
+https://cryptonews.com/th/ -> Broken
+https://cryptonews.com/sl/ -> Broken
+https://cryptonews.com/cz/ -> Broken
+https://cryptonews.com/pl/ -> Broken
+https://cryptonews.com/hu/ -> Broken
+https://cryptonews.com/ext/bestwallet/?transfer=1 -> Broken
+https://cryptonews.com/ext/bestwallet/?transfer=1 -> Broken
+]]></system-out>
+    <system-err><![CDATA[Oct 31, 2025 1:23:31 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 141
+Oct 31, 2025 1:23:31 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 141.0.7390.123. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

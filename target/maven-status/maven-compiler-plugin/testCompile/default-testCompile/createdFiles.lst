@@ -1,0 +1,7 @@
+Tests\TC03_verify_header_links.class
+Tests\standAloneTest.class
+Tests\TC02_verify_main_article_content.class
+Resources\ExtentReporterNG.class
+TestComponents\Listeners.class
+TestComponents\BaseClass.class
+Tests\TC01_verify_main_article_Title.class
